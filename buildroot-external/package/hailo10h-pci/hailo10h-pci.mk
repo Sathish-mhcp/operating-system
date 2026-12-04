@@ -9,7 +9,6 @@ HAILO10H_PCI_SITE =  $(call github,hailo-ai,hailort-drivers,$(HAILO10H_PCI_VERSI
 HAILO10H_PCI_SOURCE = hailort-drivers-v5.5.0.tar.gz
 HAILO10H_PCI_LICENSE = GPL-2.0
 HAILO10H_PCI_LICENSE_FILES = LICENSE
-HAILO10H_PCI_MODULE_SUBDIRS = linux/pcie
 
 $(eval $(kernel-module))
 $(eval $(generic-package))
